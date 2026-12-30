@@ -62,7 +62,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:2;
 .scroll::-webkit-scrollbar-thumb{background:var(--hair);border-radius:4px}
 .scroll::-webkit-scrollbar-thumb:hover{background:var(--mut)}
 
-.app-shell{display:flex;flex-direction:column;height:100dvh;overflow:hidden;position:relative;z-index:1}
+.app-shell{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden;position:relative;z-index:1}
 .left-col{order:3;width:100%;flex:1 1 auto;min-height:0;background:var(--panel);display:flex;flex-direction:column;overflow:hidden;border-top:1px solid var(--hair)}
 .brand{flex-shrink:0;padding:14px 20px 11px;border-bottom:1px solid var(--hair)}
 .brand-top{display:flex;align-items:baseline;gap:10px}
@@ -222,7 +222,7 @@ button.bar-title:hover{color:var(--ink)}
 }
 @media(max-width:1023px){
   html,body{height:auto;min-height:100%}
-  .app-shell{height:auto;min-height:100dvh;overflow:visible}
+  .app-shell{height:auto;min-height:100vh;min-height:100dvh;overflow:visible}
 
   .right-col{order:1;flex:0 0 auto;position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--hair)}
   .viewport-area{flex:0 0 auto;height:32vh;min-height:180px}
