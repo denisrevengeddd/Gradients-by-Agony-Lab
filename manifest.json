@@ -1,0 +1,26 @@
+{
+  "name": "Gradients — True-Arc Path Debugger",
+  "short_name": "Gradients",
+  "description": "See the 3D path CSS hides. Measure min-chroma, WCAG and gamut clipping on the ramp you actually export, then bake stops for CSS, SVG, OKLCH, tokens and Figma.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EDEBE6",
+  "theme_color": "#EDEBE6",
+  "categories": ["design", "utilities", "developer"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20192%20192'%3E%3Crect%20width='192'%20height='192'%20rx='48'%20fill='%23EDEBE6'/%3E%3Cpath%20d='M36%20132%20Q96%2036%20156%20132'%20stroke='%23191917'%20stroke-width='12'%20fill='none'/%3E%3Ccircle%20cx='36'%20cy='132'%20r='18'%20fill='%231F26FF'/%3E%3Ccircle%20cx='156'%20cy='132'%20r='18'%20fill='%23FF990A'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20192%20192'%3E%3Crect%20width='192'%20height='192'%20fill='%23EDEBE6'/%3E%3Cpath%20d='M60%20122%20Q96%2066%20132%20122'%20stroke='%23191917'%20stroke-width='10'%20fill='none'/%3E%3Ccircle%20cx='60'%20cy='122'%20r='11'%20fill='%231F26FF'/%3E%3Ccircle%20cx='132'%20cy='122'%20r='11'%20fill='%23FF990A'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

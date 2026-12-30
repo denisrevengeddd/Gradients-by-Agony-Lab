@@ -1,0 +1,14 @@
+# legacy / working files
+img.html
+setup.sh
+og-patch.txt
+
+# os junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# local scratch folders — add yours below
+01/
+02/
+03/
